@@ -1,0 +1,61 @@
+{
+  "title": "FinPulse input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Financial Data Mode",
+      "type": "string",
+      "description": "Choose what to fetch: fx-rates, stock-quote, sec-filings, macro-country, market-movers, company-brief, or stocks-compare.",
+      "enum": [
+        "fx-rates",
+        "stock-quote",
+        "sec-filings",
+        "macro-country",
+        "market-movers",
+        "company-brief",
+        "stocks-compare"
+      ],
+      "default": "fx-rates",
+      "editor": "select"
+    },
+    "targets": {
+      "title": "Targets",
+      "type": "array",
+      "description": "Base currencies for fx-rates (e.g. 'USD'), tickers for stock-quote/sec-filings/company-brief (e.g. 'AAPL'), or ISO country codes for macro-country (e.g. 'US').",
+      "editor": "stringList",
+      "prefill": [
+        "USD"
+      ]
+    },
+    "range": {
+      "title": "Chart Range (for stock-quote)",
+      "type": "string",
+      "description": "Historical range for stock quotes.",
+      "enum": [
+        "1d",
+        "5d",
+        "1mo",
+        "3mo",
+        "6mo",
+        "1y",
+        "2y",
+        "5y"
+      ],
+      "default": "1mo",
+      "editor": "select"
+    },
+    "maxItems": {
+      "title": "Max targets to process",
+      "type": "integer",
+      "description": "Safety cap on targets processed in one run (1-200).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 200,
+      "editor": "number"
+    }
+  },
+  "required": [
+    "mode"
+  ]
+}

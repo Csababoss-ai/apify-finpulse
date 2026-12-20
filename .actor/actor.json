@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "finpulse-stocks-fx-sec-macro-intel",
+  "title": "FinPulse: Stocks, FX Rates, SEC Filings & Macro Data",
+  "description": "Fetch live stock/ETF quotes, ECB FX rates, SEC EDGAR filings, World Bank macro indicators, and company briefs using 100% public financial APIs. Zero API keys required.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./INPUT_SCHEMA.json",
+  "output": "./OUTPUT_SCHEMA.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 512,
+  "maxMemoryMbytes": 1024
+}

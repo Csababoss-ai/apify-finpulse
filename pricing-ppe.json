@@ -1,0 +1,45 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor start",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "fx-rates",
+      "title": "ECB FX rates lookup",
+      "priceUsd": 0.003
+    },
+    {
+      "eventName": "stock-quote",
+      "title": "Stock / ETF quote",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "sec-filings",
+      "title": "SEC EDGAR filings lookup",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "macro-country",
+      "title": "World Bank macro indicators",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "market-movers",
+      "title": "Market movers snapshot",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "company-brief",
+      "title": "Deep company financial brief",
+      "priceUsd": 0.01
+    },
+    {
+      "eventName": "stocks-compare",
+      "title": "Multi-stock comparison",
+      "priceUsd": 0.015
+    }
+  ]
+}
